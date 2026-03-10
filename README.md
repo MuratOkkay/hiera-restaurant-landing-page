@@ -5,11 +5,15 @@ Proje; güçlü tipografi, koyu temalı arayüz, ürün odaklı görseller ve ak
 
 Minimal ama etkileyici bir tasarım dili ile oluşturulan bu proje, modern restoran sitelerinde kullanılan hero section, servis kartları ve ürün tanıtım alanlarını içermektedir.
 
-### 📸 Proje Önizleme
+## 📸 Proje Önizleme
 
-|                  🌩 Ana Sayfa                  |
-| :--------------------------------------------: |
-| ![Ana Sayfa](/src/assets/Gösterim/Berries.png) |
+|                🏠 Hero                 |                📰 Hero 2                 |
+| :------------------------------------: | :--------------------------------------: |
+| ![Hero](/src/assets/Gösterim/Hero.png) | ![Hero2](/src/assets/Gösterim/Hero2.png) |
+
+|                💬 Page                 |                    🛠 Page                     |
+| :------------------------------------: | :--------------------------------------------: |
+| ![Page](/src/assets/Gösterim/Page.png) | ![Page](/src/assets/Gösterim/Testimonials.png) |
 
 ---
 
