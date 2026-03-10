@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root{
+    --my-bg:#F7374F;
+    --my-primary:#88304E;
+    --my-secondary:#522546;
+    --my-color:#2C2C2C;
+    --my-footer:#1c1c1c;
+}
+body{
+    background-color: #101010;
+     overflow-x: hidden;
+}
+
+
+@keyframes spin{
+    from{
+        transform: rotate(0deg);
+        -webkit-transform: rotate(0deg);
+        -moz-transform: rotate(0deg);
+        -ms-transform: rotate(0deg);
+        -o-transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+        -webkit-transform: rotate(360deg);
+        -moz-transform: rotate(360deg);
+        -ms-transform: rotate(360deg);
+        -o-transform: rotate(360deg);
+    }
+}
+.spin{
+    animation: spin 40s linear infinite;
+    -webkit-animation: spin 40s linear infinite;
+}
